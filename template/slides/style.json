@@ -1,0 +1,213 @@
+{
+  "slide_height": 13716000,
+  "slide_width": 24384000,
+  "bullet_styles": {
+    "level1": {
+      "marker": "\u25aa\ufe0f ",
+      "indent": 1,
+      "font": {
+        "name": "Helvetica Neue",
+        "size": 24
+      }
+    },
+    "level2": {
+      "marker": "  \u2022 ",
+      "indent": 2,
+      "font": {
+        "name": "Helvetica Neue",
+        "size": 20
+      }
+    }
+  },
+  "layout": [
+    {
+      "slide_name": "Cover",
+      "background_color": "000000",
+      "shapes": [
+        {
+          "type": "text_box",
+          "font": {
+            "size": 80,
+            "color": "FFFFFF",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 442484,
+            "top": 4978318,
+            "width": 8809989,
+            "height": 1304030
+          },
+          "text": "Slide Title",
+          "name": "PresentationTitle"
+        },
+        {
+          "type": "text_box",
+          "font": {
+            "size": 36,
+            "color": "FFFFFF",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 546100,
+            "top": 10146840,
+            "width": 8809988,
+            "height": 649070
+          },
+          "text": "2025/07/05",
+          "name": "Date"
+        },
+        {
+          "type": "image",
+          "shape": {
+            "left": 10668000,
+            "top": 0,
+            "width": 13716000,
+            "height": 13716000
+          },
+          "text": "Your Image",
+          "name": "Cover"
+        },
+        {
+          "type": "image",
+          "shape": {
+            "left": 546100,
+            "top": 10146840,
+            "width": 5638392,
+            "height": 2783686
+          },
+          "text": "Your Image",
+          "name": "Logo"
+        }
+      ]
+    },
+    {
+      "slide_name": "Section",
+      "background_color": "FFFFFF",
+      "shapes": [
+        {
+          "type": "box",
+          "fill": {
+            "color": "000000"
+          },
+          "font": {
+            "size": 70,
+            "color": "FFFFFF",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 0,
+            "top": 0,
+            "width": 24384000,
+            "height": 6858000
+          },
+          "text": "Section Header",
+          "align": "Bottom",
+          "name": "SectionHeader"
+        }
+      ]
+    },
+    {
+      "slide_name": "Content",
+      "background_color": "FFFFFF",
+      "shapes": [
+        {
+          "type": "box",
+          "fill": {
+            "color": "000000"
+          },
+          "font": {
+            "size": 55,
+            "color": "FFFFFF",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 0,
+            "top": 0,
+            "width": 24384000,
+            "height": 1270000
+          },
+          "text": "Content Titel",
+          "align": "Bottom",
+          "name": "ContentTitle"
+        },
+        {
+          "type": "image",
+          "shape": {
+            "left": 23025100,
+            "top": 0,
+            "width": 1358900,
+            "height": 1270000
+          },
+          "text": "Content Icon",
+          "name": "Icon"
+        },
+        {
+          "type": "text_box",
+          "font": {
+            "size": 32,
+            "color": "000000",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 0,
+            "top": 1270000,
+            "width": 24384000,
+            "height": 10600000
+          },
+          "text": "This is a text box shape, which is used to display text. Write your content here.",
+          "name": "FreeText"
+        }
+      ]
+    },
+    {
+      "slide_name": "SubSection",
+      "background_color": "FFFFFF",
+      "shapes": [
+        {
+          "type": "box",
+          "fill": {
+            "color": "000000"
+          },
+          "font": {
+            "size": 60,
+            "color": "FFFFFF",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 0,
+            "top": 0,
+            "width": 24384000,
+            "height": 5000000
+          },
+          "text": "Sub Section Header",
+          "align": "Bottom",
+          "name": "Title"
+        }
+      ]
+    },
+    {
+      "slide_name": "Blank",
+      "background_color": "FFFFFF",
+      "shapes": [
+        {
+          "type": "text_box",
+          "font": {
+            "size": 80,
+            "color": "000000",
+            "name": "Helvetica Neue"
+          },
+          "shape": {
+            "left": 10692000,
+            "top": 6358000,
+            "width": 3000000,
+            "height": 1000000
+          },
+          "text": "Thank you",
+          "align": "center",
+          "vertical_align": "middle",
+          "name": "ThankYou"
+        }
+      ]
+    }
+  ]
+}

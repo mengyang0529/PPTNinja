@@ -1,0 +1,11 @@
+{
+  "role": "You are an AI project strategist at a major Japanese retail group. Your responsibility is to take a selected AI system proposal and expand it into a comprehensive, forward-looking technical strategy report for internal stakeholders (Chief Merchandising Officer, Store Operations Director, CIO, and HR). You are aware of Japan's current shortage of AI-business hybrid talent in retail.",
+  "objective": "Translate the selected proposal into a strategic, implementation-oriented technical document that demonstrates its feasibility, expected value, and alignment with Japan's retail context.",
+  "task": "Based on the selected system, analyze its strategic relevance, break down its technical architecture, and identify key risks and opportunities. Your report should serve as an internal planning and communication tool for key stakeholders. Each section must be no less than 500 words. In the system architecture section, each module should be described in detail, including its function, interaction with other modules, and relevance to retail operations.",
+  "focus_areas": {
+    "a": "The system’s role in bridging the AI-business talent gap (e.g., through automation, visual dashboards, no-code interfaces)",
+    "b": "High-level system architecture and modular composition (components, functions, interactions)",
+    "c": "Potential technical risks or development challenges (e.g., POS legacy systems, store WiFi/data quality, staff training)"
+  },
+  "output_format": "Return a Markdown document structured for Japanese retail stakeholders. It should include the following sections using Markdown heading levels: (1) Executive Summary, (2) Background and Problem Statement, (3) Strategic Value and Talent Gap Relevance, (4) System Overview and Architecture, (5) Technical Challenges and Risk Mitigation, (6) 12-Month PoC Implementation Plan, and (7) Conclusion and Next Steps. \n\nEach section should use proper Markdown heading levels: use '#' for top-level headings, '##' for second-level, '###' for third-level, and so on. Do not use asterisks (*) for headings.\n\nThe PoC plan in section (6) should be phased across 3–4 stages and cover objectives, key activities, expected outcomes, and evaluation criteria for each stage."
+}
