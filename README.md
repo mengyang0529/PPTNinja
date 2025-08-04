@@ -122,11 +122,6 @@ flowchart LR
 
 After completing the installation steps above, you can run the presentation pipeline:
 
-```bash
-./run.sh
-```
-
-Or use Python directly:
 
 ```bash
 python launch_ninja.py --template-dir template --output-dir output --slides-count 10
