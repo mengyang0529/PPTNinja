@@ -143,7 +143,7 @@ python launch_ninja.py --template-dir template --output-dir output --slides-coun
 5. Apply template-based formatting
 
 ## Future Work
-
+- **Automatic Generate Roles from Task Description**: We are going to prepare a UI that allows users to input a task and select a PPT template
 - **Automatic Template Parsing**: Convert PPTX styles to JSON-based layout configuration automatically
 - **Extended Shape Support**: Add more PPTX shape types for richer visual content
 - **AI-Driven Infographic Generation**: Search relevant data and generate charts or visual elements automatically
